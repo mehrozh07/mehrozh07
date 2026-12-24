@@ -119,4 +119,4 @@ BS in Computer Science, Bahauddin Zakariya University, Multan (2018 to 2022).
 
 ## Have an app in mind?
 
-Email me at [mehrooz.dev@gmail.com](mailto:mehrozhassan68@gmail.com) and tell me what it should do. I usually reply within a few hours.
+Email me at [mehrozhassan68@gmail.com](mailto:mehrozhassan68@gmail.com) and tell me what it should do. I usually reply within a few hours.
