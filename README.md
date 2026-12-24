@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://mehrozportfolio.web.app"><img src="./assets/btn-portfolio.svg" height="38" alt="See my portfolio"></a>
-  <a href="mailto:mehrooz.dev@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email me"></a>
+  <a href="mailto:mehrozhassan68@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email me"></a>
   <a href="https://www.linkedin.com/in/mehroz-h07/"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/mehroz_h07"><img src="./assets/btn-instagram.svg" height="38" alt="Instagram"></a>
   <a href="https://www.facebook.com/mehrozh007"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook"></a>
